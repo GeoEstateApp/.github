@@ -49,17 +49,6 @@ GeoEstate’s journey is just beginning. We are committed to continually enhanci
 
 Looking ahead, we plan to incorporate deeper AI-driven insights and expand neighborhood analytics, making map exploration more interactive and engaging. With each evolution, GeoEstate will redefine the way users connect with real estate and their communities, blending cutting-edge technology, seamless usability, and continuous innovation to offer a future-proof platform.
 
-### Meet the Visionaries Behind GeoEstate
-
-- **[Ayesha Virk]((https://github.com/ayesha-asad07))**: Founder, Full Stack Developer
-- **[Robert Bui]((https://github.com/Robbierayrob))**: Product Lead, Backend Lead
-- **[Vikramaditya Dhumal]((https://github.com/vikramadityaiwnl))**: Frontend Lead, Full Stack Developer
-- **[Humera]((https://github.com/H-raheel))**: Backend Developer, DB Developer
-- **[Yaseen]((https://github.com/yaseen2402))**: DB, Backend Developer
-- **[Aditya Sengupta]((https://github.com/aseng21))**: Frontend Lead, Full Stack Developer
-- **[Dip]((https://github.com/sdiptac))**: Backend, Full Stack Developer
-- **[Zainab Rashid]((https://github.com/redfyel))**: Frontend Developer, UI/UX Lead
-- **[Shelian Gladis]((https://github.com/redfyel))**: Frontend Developer, Designer
 
 <!--
 
